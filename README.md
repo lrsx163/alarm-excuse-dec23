@@ -13,7 +13,7 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The program writes the single entry line (at most 160 characters) to `/output/entry.txt`.
+The program writes the single entry line (123 characters, within the 160-character gate) to `/output/entry.txt` and makes that file readable (mode 0644).
 
 ---
 
